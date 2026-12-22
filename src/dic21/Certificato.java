@@ -2,6 +2,6 @@ package dic21;
 
 public interface Certificato {
 	int getAnnoCertificato();
-	String cognomeMedico();
-	boolean certificatoValido();
+	String getCognomeMedico();
+	boolean getCertificatoValido(); 
 }

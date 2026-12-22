@@ -56,8 +56,24 @@ public class Studente extends Persona implements Certificato{
 		return cognomeMedico;
 	}
 	
-	@Override boolean certificatoValido() {
+	@Override public boolean getCertificatoValido() {
 		return annoCertificato >= 2026 - 2;
+	}
+	
+	public int getClasse() {
+		return classe;
+	}
+	
+	public char getSezione() {
+		return sezione;
+	}
+	 
+	public String getMatricola() {
+		return matricola;
+	}
+	
+	@Override public String toString() {
+		return getNome() + " " + getCognome() + " - nato nel " + getAnnoNascita() + " - Classe " + classe + sezione + " - Matr. " + matricola + " - Cert " + annoCertificato + " Medico: " + cognomeMedico;
 	}
 	
 }
